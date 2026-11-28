@@ -25,6 +25,9 @@
   ],
   "tiles": [
     {
+      "name": "Anime Wow",
+      "filename": "anime-wow.mp3"
+    },{
       "name": "Akechi-I Hate You",
       "filename": "I'm Going To Be Entirely Honest With You, I Hate You.mp3"
     },
@@ -67,6 +70,10 @@
     {
       "name": "Excuse Me, Whaaaat??",
       "filename": "Excuse Me Whaaaat.mp3"
+    },
+    {
+      "name": "Fahhh",
+      "filename": "fahhh.mp3"
     },
     {
       "name": "Foghorn",
@@ -119,6 +126,10 @@
     {
       "name": "Kaiba 3rd Rate",
       "filename": "You're a Third Rate Duelist, With a Fourth Rate Deck!.mp3"
+    },
+    {
+      "name": "Metal Pipe Clang",
+      "filename": "metal-pipe-clang.mp3"
     },
     {
       "name": "Objection",
